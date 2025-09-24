@@ -1,0 +1,1 @@
+Place your background image here, e.g., kurmanji_texture.jpg
